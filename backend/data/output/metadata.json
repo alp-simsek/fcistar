@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-01",
+  "last_updated": "2026-12-02",
   "sample_start": "1990-06-30",
   "sample_end": "2026-09-30",
   "last_quarter": "2026-09-30",
   "last_official_date": "2026-10-30",
-  "nowcast_through": "2026-11-30",
-  "fcistar_last": -0.614912,
-  "fcistar_forecast": -0.684047,
+  "nowcast_through": "2026-12-02",
+  "fcistar_last": -0.46607,
+  "fcistar_forecast": -0.616918,
   "fcistar_forecast_through": "2026-12-31",
   "spf_target_quarter": "2026Q4",
   "spf_survey_quarter": "2026Q4"
